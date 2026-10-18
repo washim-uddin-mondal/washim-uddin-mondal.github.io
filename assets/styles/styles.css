@@ -1123,6 +1123,11 @@ h3,
   height: 1.5rem;
 }
 
+.profile-icon-svg.github-icon {
+  width: 1.82rem;
+  height: 1.82rem;
+}
+
 @media (max-width: 800px) {
   .lab-banner {
     padding-top: 0.92rem;
