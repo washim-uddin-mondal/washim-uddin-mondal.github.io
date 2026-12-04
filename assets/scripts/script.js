@@ -142,6 +142,8 @@ function setupPublicationFilters() {
     });
   };
 
+  applyFilter("all");
+
   filterWrap.querySelectorAll("button[data-filter]").forEach((button) => {
     button.addEventListener("click", () => {
       const filter = button.dataset.filter || "all";
